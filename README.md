@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0344-reverse-string) |
+| [0876-middle-of-the-linked-list](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0237-delete-node-in-a-linked-list) |
 | [0707-design-linked-list](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0707-design-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Recursion
 |  |
