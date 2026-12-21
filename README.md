@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0215-kth-largest-element-in-an-array) |
 ## Sorting
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0217-contains-duplicate) |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0234-palindrome-linked-list) |
@@ -276,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0206-reverse-linked-list) |
@@ -368,4 +372,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0509-fibonacci-number) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
