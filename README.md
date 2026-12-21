@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0509-fibonacci-number](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0628-maximum-product-of-three-numbers) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0234-palindrome-linked-list) |
+| [0509-fibonacci-number](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/1922-count-good-numbers) |
 ## Stack
 |  |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0053-maximum-subarray) |
+| [0509-fibonacci-number](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0509-fibonacci-number) |
 ## Backtracking
 |  |
 | ------- |
@@ -361,4 +364,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0104-maximum-depth-of-binary-tree) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
