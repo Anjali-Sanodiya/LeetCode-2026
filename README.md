@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0628-maximum-product-of-three-numbers) |
+| [1137-n-th-tribonacci-number](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/1137-n-th-tribonacci-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -315,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0053-maximum-subarray) |
 | [0509-fibonacci-number](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/1137-n-th-tribonacci-number) |
 ## Backtracking
 |  |
 | ------- |
@@ -372,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/Anjali-Sanodiya/LeetCode-2026/tree/master/1137-n-th-tribonacci-number) |
 ## Merge Sort
 |  |
 | ------- |
