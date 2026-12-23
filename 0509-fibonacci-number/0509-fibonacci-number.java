@@ -1,7 +1,7 @@
 class Solution {
     public int fib(int n) {
 
-        if(n==0 || n==1)   return n;
+        if(n==0 || n==1)   return n;        // Tabulation/ bottom-up approach
         int dp[] = new int[n+1];
 
         dp[0]=0;
@@ -18,7 +18,7 @@ class Solution {
 
 
 // public int fib(int n) {
-//         int dp[]= new int[n+1];
+//         int dp[]= new int[n+1];          // Memoization/ Top-down approach
 //         Arrays.fill(dp,-1);
 //         return helper(n, dp);
 //     }
